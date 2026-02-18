@@ -90,15 +90,42 @@ section h3 {
 }
 
 .participants-list {
-  margin: 8px 0 0 18px;
+  margin: 8px 0 0 0;
   padding-left: 0;
-  list-style-type: disc;
+  list-style: none;
 }
 
 .participants-list li {
   font-size: 14px;
   color: #333;
-  margin-bottom: 3px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.participant-email {
+  overflow-wrap: anywhere;
+}
+
+.participant-remove {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+.participant-remove:hover {
+  background: rgba(198,40,40,0.06);
+}
+
+.participant-remove:focus {
+  outline: 2px solid rgba(198,40,40,0.16);
 }
 
 .participants-section.empty {
